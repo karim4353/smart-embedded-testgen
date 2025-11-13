@@ -1,0 +1,3 @@
+smart-embedded-testgen-starter
+- Minimal prototype for automated test generation and simulation for embedded systems.
+- Contains backend (Flask), simple NLP parser, simulator, Streamlit UI, CLI, and example data.

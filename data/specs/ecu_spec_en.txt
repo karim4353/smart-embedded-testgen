@@ -1,0 +1,3 @@
+ECU signals: engine_rpm, vehicle_speed, oil_temp
+Thresholds: 100.0 C, 5.0 V
+Modes: mode_NORMAL, mode_FAILSAFE
